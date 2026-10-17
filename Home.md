@@ -12,9 +12,9 @@
 * **[🌐 Настройка DNS over HTTPS (DoH)](DNS-Setup)** — всё о готовом защищенном DNS-сервере Cloudflare Zero Trust:
   * Быстрый старт в браузерах и роутерах.
   * Тонкая настройка OpenWrt (`https-dns-proxy` + `dnsmasq`).
-  * Предотвращение утечек DNS в Яндекс/провайдер (`noresolv`).
+  * Предотвращение утечек DNS к апстримам WAN/провайдера (`noresolv`).
   * Фильтрация IPv6 (`filter_aaaa`).
-  * Почему необходима связка со средствами обхода DPI (`zapret2`).
+  * Защита Cloudflare DoH и SNI: связка с VPN (`#PROXY`) и Anti-DPI утилитами (`zapret`, `ByeDPI`, `GoodbyeDPI` и др.).
 
 * **[🔧 Решение проблем (Troubleshooting)](Troubleshooting)** — разбор частых сбоев и ошибок:
   * Ошибка подмены сертификата в Firefox Developer Edition (коллизия сокетов HTTP/2 Connection Coalescing).
